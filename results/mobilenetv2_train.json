@@ -1,0 +1,8 @@
+{
+  "model": "mobilenetv2",
+  "total_params": 2266951,
+  "tflite_size_mb": 8.921,
+  "best_val_accuracy": 1.0,
+  "epochs_run": 18,
+  "training_time_seconds": 2417.4
+}

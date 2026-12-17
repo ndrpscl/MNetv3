@@ -1,0 +1,8 @@
+{
+  "model": "mobilenetv2_smoke",
+  "total_params": 2266951,
+  "tflite_size_mb": 8.921,
+  "best_val_accuracy": 0.996610164642334,
+  "epochs_run": 2,
+  "training_time_seconds": 193.0
+}
